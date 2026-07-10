@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://chrisnankervis.com">
     <img
-      src="https://chrisnankervis.com/images/open-graph.jpg"
+      src="assets/cnk-logo.png"
       alt="Chris Nankervis"
-      width="720"
+      width="360"
     />
   </a>
 </p>
