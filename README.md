@@ -19,22 +19,11 @@
 </p>
 
 <p align="center">
-  In the past I've been fortunate enough to do this at companies like
-  <a href="https://hotdoc.com.au">HotDoc</a>,
-  <a href="https://greensync.com">GreenSync</a>, and
-  <a href="https://activepipe.com">ActivePipe</a>.
-</p>
-
-<p align="center">
   If you have a role that might be a good fit or just want to chat, please drop me a line.
 </p>
 
 <p align="center">
   <a href="https://chrisnankervis.com">Website</a>
   &nbsp;|&nbsp;
-  <a href="https://github.com/chrisnankervis">GitHub</a>
-  &nbsp;|&nbsp;
   <a href="https://twitter.com/chrisnankervis">X / Twitter</a>
-  &nbsp;|&nbsp;
-  <a href="https://last.fm/user/chrisnankervis">Last.fm</a>
 </p>
