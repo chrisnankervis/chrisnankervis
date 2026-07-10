@@ -3,7 +3,7 @@
     <img
       src="assets/cnk-logo.png"
       alt="Chris Nankervis"
-      width="360"
+      width="240"
     />
   </a>
 </p>
