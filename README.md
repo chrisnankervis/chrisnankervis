@@ -8,10 +8,10 @@
   </a>
 </p>
 
-<h1 align="center">G'day, I'm Chris Nankervis</h1>
+<h1 align="center">G'day, I'm Chris Nankervis 👋</h1>
 
 <p align="center">
-  <strong>Engineering Manager</strong> based in <strong>Melbourne, Australia</strong>.
+  I'm an <strong>Engineering Manager</strong> based in <strong>Melbourne, Australia</strong>.
 </p>
 
 <p align="center">
